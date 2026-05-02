@@ -1,0 +1,12 @@
+{
+  "name": "logging-middleware",
+  "version": "1.0.0",
+  "description": "AffordMed evaluation logging middleware — sends structured logs to the evaluation API",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": ["logging", "middleware", "affordmed"],
+  "author": "prakash raj sandipudi",
+  "license": "MIT"
+}
